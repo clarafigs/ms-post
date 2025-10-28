@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: ms-post
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ms-post
+    username: postgres
+    password: clarapost
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8083
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
